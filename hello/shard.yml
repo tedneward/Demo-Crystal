@@ -1,0 +1,13 @@
+name: hello
+version: 0.1.0
+
+authors:
+  - Ted Neward <ted@tedneward.com>
+
+targets:
+  hello:
+    main: src/hello.cr
+
+crystal: '>= 1.12.1'
+
+license: MIT
